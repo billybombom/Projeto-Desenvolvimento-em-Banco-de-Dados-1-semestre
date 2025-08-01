@@ -1,0 +1,36 @@
+<link rel="stylesheet" href="/arquivosEstilos/edit.css">
+    <body>
+       <header>
+       <form action="/dashboard"><button id="btn-dashboard">DASHBOARD</button></form>
+    </header>
+
+        <section class="formulario">
+
+                <div class="titulo">
+                    <h1 id="titulo-add">Cadastrar Pessoa</h1>
+                </div>
+
+                    <form action="/add" method="post">
+                        <div class="inputs">
+                            <label for="input-nome">Nome</label>
+                            <input type="text" name="nome" id="input-nome">
+                            <label for="input-sobrenome">Sobrenome</label>
+                            <input type="text" name="sobrenome" id="input-sobrenome">
+                            <label for="input-idade">Idade</label>
+                            <input type="number" name="idade" id="input-idade" >
+                            <label for="input-data_nascimento">Data de Nascimento</label>
+                            <input type="date" name="dateNascimento" id="input-data_nascimento">
+                            <label for="input-email">Email</label>
+                            <input type="text" name="email" id="input-email" >
+                            <label for="input-cargo">Cargo</label>
+                            <input type="text" name="cargo" id="input-cargo" >
+                            <label for="input-salario">Salário</label>
+                            <input type="number" name="salario" id="input-salario" step="0.01">
+                        </div>
+                        <button type="submit" id="btn-cadastrar-editar">CADASTRAR PESSOA</button>
+                    </form>
+        </section>
+
+    </body>
+
+

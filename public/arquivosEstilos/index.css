@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Serif+Display:ital@0;1&family=Oswald:wght@200..700&family=Outfit:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: url(/imgs/Server\ status-pana.svg);
+    background-repeat: no-repeat;
+    background-position: right;
+    height: 100vh;
+    margin: 0;
+    gap: 50px;
+    background-color: #BDD8F1;
+}
+
+
+table {
+    border-collapse: collapse;
+    width: 80%;
+    background-color: #ffffff;
+    border-radius: 10px;
+    
+    
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+    
+}
+th{
+    background-color: #214177;
+    color: #BDD8F1;
+}
+
+#btn-edit-delete{
+    background: none;
+    border: none;
+}
+#td-btns{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+#titulo-dashboard,#subtitulo-dashbaorad{
+    color: #214177;
+    margin-top: 50px;
+    font-family: "DM Serif Display", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.titulos{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#btn-add {
+    border: 2px solid #214177;
+    background-color: #214177;
+    border-radius: 0.9em;
+    cursor: pointer;
+    padding: 0.8em 1.2em 0.8em 1em;
+    transition: all ease-in-out 0.2s;
+    font-size: 16px;
+}
+  
+ #btn-add span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-weight: 600;
+}
+  
+#btn-add:hover {
+    background-color: #0071e2;
+}

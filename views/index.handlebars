@@ -1,0 +1,58 @@
+    <link rel="stylesheet" href="/arquivosEstilos/index.css">
+<body>
+        <h1 id="titulo-dashboard">DASHBOARD</h1>
+        <form action="/add">
+            <button id="btn-add">
+                <span>
+                  <svg
+                    height="24"
+                    width="24"
+                    viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path d="M0 0h24v24H0z" fill="none"></path>
+                    <path d="M11 11V5h2v6h6v2h-6v6h-2v-6H5v-2z" fill="currentColor"></path>
+                  </svg>
+                  Cadastrar nova Pessoa
+                </span>
+              </button>
+        </form>
+    </div>
+    <table>
+        <tr>
+            <th>Nome</th>
+            <th>Sobrenome</th>
+            <th>Idade</th>
+            <th>Data de Nascimento</th>
+            <th>Email</th>
+            <th>Cargo</th>
+            <th>Salário</th>
+            <th>Ação</th>
+        </tr>
+        {{#each selectDados}}
+        <tr>
+            <td>{{this.nome}}</td>
+            <td>{{this.sobrenome}}</td>
+            <td>{{this.idade}}</td>
+            <td>{{this.dateNascimento}}</td>
+            <td>{{this.email}}</td>
+            <td>{{this.cargo}}</td>
+            <td>{{this.salario}}$</td>
+            <td id="td-btns">
+                <form action="/cadastros/edit/{{this.id}}" method="get">
+                    <button type="submit" id="btn-edit-delete">
+                        <img src="/imgs/editar.png" alt="">
+                    </button>
+                </form>
+                <form action="/excluirCadastrado/{{this.id}}" method="post">
+                    <button type="submit" id="btn-edit-delete">
+                        <img src="/imgs/botao-excluir.png" alt="">
+                    </button>
+                </form>
+            </td>
+            {{/each}}
+          </tr>
+
+    </table>
+</body>
+</html>

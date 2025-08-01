@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100vh;
+    background-color: #BDD8F1;
+    background-image: url(/imgs/backgroundrotaAdd.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    flex-direction: column;
+}
+
+header{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+}
+
+
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+    background-color: #214177;
+    padding: 5rem;
+    gap: 10px;
+    width: 30%;
+    align-items: center;
+    gap: 20px;
+    background: transparent;
+
+}
+
+label{
+    color: black;
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+input{
+     width: 20rem;
+     height: 2.5rem;
+     border: initial 1px white;
+     transition: 300ms linear;
+
+}
+
+input:hover{
+    transition: 300ms linear;
+    scale: 1.1;
+}
+
+#img-form{
+    width: 50em;
+}
+
+#btn-dashboard{
+    background-color: #3667A6;
+    border: none;
+    height: 2.5rem;
+    width: 30rem;
+    color: #F6FCDF;
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+#btn-dashboard:hover{
+    background-color: #3d94cf;
+}
+
+#btn-cadastrar-editar{
+    background-color: #3667A6;
+    border: none;
+    height: 2.5rem;
+    width: 30rem;
+    color: #F6FCDF;
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    transition: 300ms linear;
+
+}
+
+#btn-cadastrar-editar:hover{
+    scale: 0.90;
+    transition: 300ms linear;
+}
+
+.inputs{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 10px;
+    
+    
+}
+
+#titulo-add{
+    color: #214177;
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
